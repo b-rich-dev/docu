@@ -1,0 +1,110 @@
+# Angular 21 .gitignore
+# Version: Angular 21 / Node.js 22+ / TypeScript 5.x
+
+# ========================
+# Abhängigkeiten
+# ========================
+node_modules/
+.pnp
+.pnp.js
+.yarn/cache
+.yarn/unplugged
+
+# ========================
+# Angular Build-Output
+# ========================
+dist/
+.angular/
+.angular/cache/
+.angular/cache/*/
+# Server-Side Rendering Output
+dist/server/
+*.js.map
+
+# ========================
+# Angular CLI Cache
+# ========================
+.angular/
+.cache/
+
+# ========================
+# Umgebungsvariablen
+# ========================
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env.*.local
+
+# Angular Environments werden über src/environments/ verwaltet
+# Diese Dateien NICHT ignorieren – sie gehören ins Repo (keine Secrets!)
+# src/environments/environment.ts
+# src/environments/environment.production.ts
+
+# ========================
+# Test-Artefakte
+# ========================
+coverage/
+.nyc_output/
+karma/
+/test-results.xml
+/playwright-report/
+/test-results/
+
+# ========================
+# Logs
+# ========================
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ========================
+# TypeScript-Compiler
+# ========================
+*.tsbuildinfo
+
+# ========================
+# Temporäre Dateien
+# ========================
+tmp/
+temp/
+*.tmp
+*.bak
+*.swp
+
+# ========================
+# IDE / Editor
+# ========================
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# ========================
+# Paketmanager-Locks
+# ========================
+# package-lock.json   # Auskommentieren wenn package-lock.json getrackt werden soll
+# pnpm-lock.yaml

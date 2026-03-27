@@ -1,0 +1,143 @@
+# Django REST Framework .gitignore
+# Version: DRF 3.15+ / Django 5.x / Python 3.12
+# Basiert auf Django 5 .gitignore + DRF-spezifische Ergänzungen
+
+# ========================
+# Python / Bytecode
+# ========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+
+# ========================
+# Virtuelle Umgebungen
+# ========================
+.venv/
+venv/
+env/
+ENV/
+.python-version
+
+# ========================
+# Secrets / Credentials / API-Keys
+# ========================
+.env
+.env.local
+.env.development
+.env.production
+.env.staging
+.env.*.local
+local_settings.py
+secrets.py
+
+# DRF Token-Dateien (falls lokal generiert/exportiert)
+tokens.json
+api_keys.json
+*.token
+*.key
+
+# JWT-Secrets
+jwt_secret.txt
+*.pem
+*.p12
+
+# ========================
+# Django-spezifisch
+# ========================
+db.sqlite3
+db.sqlite3-journal
+media/
+staticfiles/
+static_root/
+
+# ========================
+# DRF Schema / OpenAPI
+# ========================
+# Generierte Schema-Dateien (aus drf-spectacular / drf-yasg)
+# Können entweder committed oder ignoriert werden – je nach Workflow
+# openapi.yaml
+# openapi.json
+# schema.yaml
+# schema.json
+
+# ========================
+# Pip / Build / Distribution
+# ========================
+dist/
+build/
+*.egg-info/
+*.egg
+MANIFEST
+wheels/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# ========================
+# Test-Artefakte
+# ========================
+.coverage
+.coverage.*
+coverage/
+.pytest_cache/
+htmlcov/
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+
+# ========================
+# Type Checking
+# ========================
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+.pytype/
+
+# ========================
+# REST Client Dateien (mit Passwörtern – nie committen!)
+# ========================
+*.http.env.json
+rest_client_env.json
+thunder-tests/environments/*.json
+
+# HTTP-Test-Dateien (ohne Credentials können committed werden)
+# *.http    # Auskommentieren wenn HTTP-Testdateien ins Repo sollen
+
+# ========================
+# Logs
+# ========================
+logs/
+*.log
+django.log
+access.log
+error.log
+
+# ========================
+# Celery (häufig mit DRF verwendet)
+# ========================
+celerybeat-schedule
+celerybeat.pid
+*.pid
+
+# ========================
+# IDE / Editor
+# ========================
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/launch.json
+.idea/
+*.sw?
+
+# macOS
+.DS_Store
+._*
+
+# Windows
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/

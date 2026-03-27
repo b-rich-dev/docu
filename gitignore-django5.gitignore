@@ -1,0 +1,132 @@
+# Django 5 .gitignore
+# Version: Django 5.x / Python 3.12
+
+# ========================
+# Python / Bytecode
+# ========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+
+# ========================
+# Virtuelle Umgebungen
+# ========================
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.virtualenv/
+.python-version
+
+# ========================
+# Umgebungsvariablen / Secrets
+# ========================
+.env
+.env.local
+.env.development
+.env.production
+.env.*.local
+local_settings.py
+secrets.py
+
+# ========================
+# Django-spezifisch
+# ========================
+db.sqlite3
+db.sqlite3-journal
+
+# Medien-Uploads (sind Laufzeit-Daten, kein Code)
+media/
+
+# Statische Dateien (werden durch collectstatic generiert)
+staticfiles/
+static_root/
+
+# Django Secret Key (nie committen!)
+# Sicherstellen, dass SECRET_KEY nur aus Umgebungsvariablen kommt
+
+# ========================
+# Pip / Build / Distribution
+# ========================
+dist/
+build/
+*.egg-info/
+*.egg
+MANIFEST
+.eggs/
+pip-log.txt
+pip-delete-this-directory.txt
+pip-selfcheck.json
+wheels/
+.installed.cfg
+
+# ========================
+# Test-Artefakte
+# ========================
+.coverage
+.coverage.*
+coverage/
+.pytest_cache/
+htmlcov/
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+
+# ========================
+# Mypy / Type Checking
+# ========================
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+.pytype/
+
+# ========================
+# Jupyter Notebooks
+# ========================
+.ipynb_checkpoints
+*.ipynb
+
+# ========================
+# Celery
+# ========================
+celerybeat-schedule
+celerybeat.pid
+*.pid
+
+# ========================
+# Logs
+# ========================
+logs/
+*.log
+django.log
+
+# ========================
+# IDE / Editor
+# ========================
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/launch.json
+.idea/
+*.suo
+*.sw?
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
